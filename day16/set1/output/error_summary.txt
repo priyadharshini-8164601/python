@@ -1,0 +1,10 @@
+PAYMENT ERROR SUMMARY
+=====================
+
+Failure counts:
+KeyError: 21
+
+Payment mode totals:
+
+Successful payments: 0
+Failed payments: 21
